@@ -1,0 +1,11 @@
+.env
+.env.local
+backups/
+pgdata/
+*.dump
+*.backup
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

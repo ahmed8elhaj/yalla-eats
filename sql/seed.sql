@@ -8,6 +8,8 @@ INSERT INTO restaurants (nom, pseudo_gerant, typecuisine, ouvert)
 VALUES ('Green Food', 'Sara', 'healthy', TRUE);
 INSERT INTO restaurants (nom, pseudo_gerant, typecuisine, ouvert)
 VALUES ('Sweet Palace', 'Salma', 'dessert', TRUE);
+INSERT INTO restaurants (nom, pseudo_gerant, typecuisine, ouvert)
+VALUES ('Salade', 'Salma', 'healthy', FALSE);
 
 SELECT * FROM restaurants;
 

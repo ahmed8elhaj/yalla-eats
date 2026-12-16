@@ -35,3 +35,17 @@ SELECT * FROM plats ORDER BY categorie;
 SELECT * FROM plats ORDER BY nom;
 
 SELECT * FROM plats ORDER BY id DESC LIMIT 10;
+
+--Calculer
+
+SELECT COUNT(*) FROM plats;
+
+SELECT ROUND(AVG(prix), 2) AS prix_moyen FROM plats;
+
+SELECT MIN(prix) AS prix_minimum, MAX(prix) AS prix_maximum FROM plats;
+
+SELECT SUM(nombre_commandes) AS total_commandes FROM plats;
+
+SELECT ROUND(SUM(temps_preparation) / 60.0,2) AS total_heures FROM plats;
+
+SELECT COUNT(*) AS total_plats FROM plats WHERE restaurant_id = 1;

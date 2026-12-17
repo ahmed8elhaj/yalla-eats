@@ -49,3 +49,17 @@ SELECT SUM(nombre_commandes) AS total_commandes FROM plats;
 SELECT ROUND(SUM(temps_preparation) / 60.0,2) AS total_heures FROM plats;
 
 SELECT COUNT(*) AS total_plats FROM plats WHERE restaurant_id = 1;
+
+--Regrouper
+
+SELECT categorie, COUNT(*) AS total_plats FROM plats GROUP BY categorie;
+
+SELECT categorie, SUM(nombre_commandes) AS total_commandes FROM plats GROUP BY categorie ORDER BY total_commandes DESC;
+
+SELECT categorie, COUNT(*) AS total_plats FROM plats GROUP BY categorie HAVING COUNT(*) >= 3;
+
+SELECT restaurant_id, COUNT(*) AS total_plats FROM plats GROUP BY restaurant_id;
+
+SELECT restaurant_id, COUNT(*) AS total_plats FROM plats WHERE nombre_commandes> 5;
+
+SELECT restaurant_id, COUNT(*) AS total_plats FROM plats GROUP BY restaurant_id HAVING COUNT(*) >= 5;
